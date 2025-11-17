@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Debug files
+debug_*.png
+font_test*.png
+
+# macOS
+.DS_Store
